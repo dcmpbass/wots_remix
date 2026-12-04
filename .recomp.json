@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Way of the Samurai",
+  "system": "PS2",
+  "type": "decomp",
+  "status": "in-progress",
+  "project": "wots_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-20407"
+  },
+  "notes": "Matching progress is 7.76% bytes · 881/3,187 functions as of December 3, 2026. Splat is the planned export layout."
+}
